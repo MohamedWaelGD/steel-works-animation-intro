@@ -55,7 +55,7 @@ const startIntro = () => {
 
   intro
     .to(loadingBar, { x: "245vw", duration: 0.35 })
-    .to(loader, { yPercent: -100, duration: 1.3 }, 0.2)
+    .to(loader, { yPercent: -100, duration: 1.5 }, 0.2)
     .to(
       cards,
       {
